@@ -1,19 +1,9 @@
 <!doctype html>
-<!--
-  Startseite von Escape the Stars IDLE: stellt das Spiel vor, zeigt Screenshots und die großen Systeme und sagt, wo es das Spiel gibt.
-  Konzept: plaene/25-homepage-neu.md (07.12.2026). Deutsch und Englisch (Umschalter oben rechts, sprache.js). Stil wie im Spiel (stil.css).
-  Impressum und Datenschutz sind nur klein in der Fußzeile verlinkt (impressum.html, datenschutz.html).
-  Google verlangt für das Organisationskonto der Play Console eine Webseite; diese Seite ist sie.
-  Name, E-Mail und Discord-Link müssen zu src/links.ts passen, das prüft tests/website.test.ts.
-  Sobald das Spiel im Play Store ist: die „Bald bei Google Play“-Knöpfe durch das offizielle Google-Play-Badge
-  mit Link auf die Store-Seite ersetzen (Badge-Richtlinien von Google beachten) und den Hinweis darunter streichen.
-  Screenshots: screenshots/<de|en>-<szene>.webp, 824 × 1784 (Handy 412 × 892 bei doppelter Dichte), aus einem späten Spielstand
-  (Titan-Klasse, Aufnahme siehe plaene/25 §4). Geheim bleiben die Schiffsklassen ab 5, Lösungen und der Schluss.
-  Szenenbilder (bilder/verfolger, weltenbaum, bastion, genesis): Z-Image-Turbo, Prompts in plaene/25 §5.
--->
 <html lang="de" class="wahl">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.googletagmanager.com; style-src 'self'; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Escape the Stars IDLE · Aus Schrott zum Schlachtschiff</title>
 <meta name="titel-de" content="Escape the Stars IDLE · Aus Schrott zum Schlachtschiff">
@@ -29,7 +19,7 @@
 <link rel="icon" href="icon.png">
 <link rel="preload" href="schrift/stencil-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="bilder/hero.webp" as="image">
-<link rel="stylesheet" href="stil.css?v=16">
+<link rel="stylesheet" href="stil.css?v=17">
 <script src="sprache.js"></script>
 <script src="statistik.js"></script>
 <script src="galerie.js" defer></script>
@@ -347,7 +337,7 @@
       <span class="btn bald" lang="de" aria-disabled="true">Bald bei Google Play</span>
       <span class="btn bald" lang="en" aria-disabled="true">Coming to Google Play</span>
     </div>
-    <dl class="felder" style="width:100%">
+    <dl class="felder breit">
       <div><dt lang="de">Gerät</dt><dt lang="en">Device</dt><dd>Android 7+</dd></div>
       <div><dt lang="de">Preis</dt><dt lang="en">Price</dt><dd lang="de">Kostenlos</dd><dd lang="en">Free</dd></div>
       <div><dt lang="de">Sprachen</dt><dt lang="en">Languages</dt><dd>DE · EN</dd></div>

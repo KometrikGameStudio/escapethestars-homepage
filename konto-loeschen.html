@@ -1,12 +1,9 @@
 <!doctype html>
-<!--
-  Konto und Daten löschen: die Seite, die Google Play für Spiele mit Benutzerkonto verlangt (Link in der Play Console unter
-  „Datensicherheit“ → „Löschen von Konten“). Muss ohne App erreichbar sein und sagen, wie man löscht, was gelöscht wird
-  und was wie lange bleibt. Passt zu server/functions/src/logik/konto.ts (30 Tage Frist, Löschung in zwei Schritten).
--->
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.googletagmanager.com; style-src 'self'; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Konto löschen · Escape the Stars IDLE</title>
 <meta name="titel-de" content="Konto löschen · Escape the Stars IDLE">
@@ -14,7 +11,7 @@
 <meta name="theme-color" content="#0b0a09">
 <link rel="canonical" href="https://escapethestars.com/konto-loeschen.html">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="stil.css?v=16">
+<link rel="stylesheet" href="stil.css?v=17">
 <script src="sprache.js"></script>
 <script src="statistik.js"></script>
 </head>

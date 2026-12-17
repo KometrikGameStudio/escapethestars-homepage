@@ -344,3 +344,4 @@ mark { background: #f2c14e; color: #14110d; padding: 0 0.3em; border-radius: 3px
 }
 @media (min-width: 800px) { .studio .hand { margin-top: max(-6%, -86px); } }
 .fuss .von img { display: inline-block; width: 28px; height: auto; margin-right: 8px; vertical-align: middle; }
+.felder.breit { width: 100%; }
