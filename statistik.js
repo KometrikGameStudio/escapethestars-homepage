@@ -44,10 +44,10 @@
     var en = document.documentElement.getAttribute('data-sprache') === 'en';
     hinweis.innerHTML = en
       ? '<p>May this site use Google Analytics to count visits anonymously? Google sets cookies for this. ' +
-        'Without consent nothing is loaded from Google. More in the <a href="datenschutz.html#en">Privacy Policy</a>.</p>' +
+        'Without consent nothing is loaded from Google. More in the <a href="/datenschutz.html#en">Privacy Policy</a>.</p>' +
         '<div class="knoepfe"><button type="button" data-statistik="nein">Decline</button><button type="button" data-statistik="ja">Accept</button></div>'
       : '<p>Darf diese Seite mit Google Analytics anonym zählen, wie sie besucht wird? Dafür setzt Google Cookies. ' +
-        'Ohne Zustimmung lädt nichts von Google. Mehr in der <a href="datenschutz.html#de">Datenschutzerklärung</a>.</p>' +
+        'Ohne Zustimmung lädt nichts von Google. Mehr in der <a href="/datenschutz.html#de">Datenschutzerklärung</a>.</p>' +
         '<div class="knoepfe"><button type="button" data-statistik="nein">Ablehnen</button><button type="button" data-statistik="ja">Zustimmen</button></div>';
     document.body.appendChild(hinweis);
   }

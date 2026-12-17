@@ -67,8 +67,9 @@ html.wahl[data-sprache='de'] [lang='en']:not(html), html.wahl[data-sprache='en']
 .leiste .marke { display: flex; align-items: center; gap: 10px; color: var(--bone); text-decoration: none; font-family: var(--stencil); font-weight: 800; font-size: 22px; letter-spacing: 0.05em; text-transform: uppercase; line-height: 1; }
 .leiste .marke img { width: 34px; height: 34px; border-radius: 8px; }
 .sprachwahl { margin-left: auto; display: flex; gap: 4px; }
-.sprachwahl button { min-width: 44px; min-height: 36px; font: 700 15px var(--body); letter-spacing: 0.08em; color: var(--dim); background: var(--groove); border: 1px solid var(--edge); border-radius: 2px; cursor: pointer; }
-.sprachwahl button[aria-pressed='true'] { color: var(--ink); background: var(--hazard); border-color: var(--hazard-deep); box-shadow: inset 0 -2px 0 var(--hazard-deep); }
+.sprachwahl button, .sprachwahl a { min-width: 44px; min-height: 36px; font: 700 15px var(--body); letter-spacing: 0.08em; color: var(--dim); background: var(--groove); border: 1px solid var(--edge); border-radius: 2px; cursor: pointer; }
+.sprachwahl a { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.sprachwahl button[aria-pressed='true'], .sprachwahl a[aria-current] { color: var(--ink); background: var(--hazard); border-color: var(--hazard-deep); box-shadow: inset 0 -2px 0 var(--hazard-deep); }
 
 /* ---------- Bausteine aus dem Spiel ---------- */
 .chip { display: inline-block; font-family: var(--stencil); font-weight: 800; font-size: 20px; line-height: 1; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); background: var(--hazard); padding: 6px 12px 5px; border-radius: 2px; box-shadow: inset 0 -2px 0 var(--hazard-deep); }

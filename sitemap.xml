@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://escapethestars.com/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://escapethestars.com/</loc><xhtml:link rel="alternate" hreflang="en" href="https://escapethestars.com/"/><xhtml:link rel="alternate" hreflang="de" href="https://escapethestars.com/de/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://escapethestars.com/"/></url>
+  <url><loc>https://escapethestars.com/de/</loc><xhtml:link rel="alternate" hreflang="en" href="https://escapethestars.com/"/><xhtml:link rel="alternate" hreflang="de" href="https://escapethestars.com/de/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://escapethestars.com/"/></url>
   <url><loc>https://escapethestars.com/impressum.html</loc></url>
   <url><loc>https://escapethestars.com/datenschutz.html</loc></url>
   <url><loc>https://escapethestars.com/konto-loeschen.html</loc></url>
