@@ -223,14 +223,12 @@ html:not(.wahl) .fuss [lang='de'] + [lang='en']::before { content: '/'; display:
 .zahlen::before { content: ''; position: absolute; inset: var(--zahlen-oben, 0) 0 0; z-index: -1; background: rgba(11, 10, 9, 0.7); box-shadow: 0 0 0 100vmax rgba(11, 10, 9, 0.7); clip-path: inset(0 -100vmax); }
 .zahlen ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
 .zahlen li { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px 12px; border: 1px solid var(--edge); border-radius: 3px; background: linear-gradient(178deg, rgba(53, 50, 46, 0.92), rgba(36, 34, 32, 0.92)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 8px 20px rgba(0, 0, 0, 0.55); }
-.zahlen li:last-child { grid-column: 1 / -1; }
 .zahlen b { font-family: var(--stencil); font-weight: 800; font-size: 40px; line-height: 0.95; letter-spacing: 0.02em; color: var(--hazard); text-shadow: 0 2px 0 rgba(0, 0, 0, 0.6); }
 .zahlen b small { font-size: 24px; margin-left: 2px; }
 .zahlen span { font-size: 14.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--dim); line-height: 1.25; }
 @media (min-width: 760px) {
   .zahlen { margin-top: -38px; --zahlen-oben: 38px; }
-  .zahlen ul { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-  .zahlen li:last-child { grid-column: auto; }
+  .zahlen ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 /* Logbuch und die drei Schritte */
